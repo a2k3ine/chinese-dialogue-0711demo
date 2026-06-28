@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/chinese-dialogue-0711demo/sw.js', { scope: '/chinese-dialogue-0711demo/' })})}
